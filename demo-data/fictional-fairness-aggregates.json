@@ -1,0 +1,55 @@
+{
+  "note": "100% synthetic demonstration aggregates. Structurally separate from candidate records — zero individual linkage. Group D (applications: 4) illustrates the UI governance suppression floor (n < 5).",
+  "cohort": "2026 demo cohort (synthetic — showcase sample)",
+  "minCellFloor": 5,
+  "records": [
+    {
+      "group": "Synthetic Group A",
+      "applications": 120,
+      "reachedScreening": 84,
+      "reachedAssessment": 66,
+      "reachedInterview": 48,
+      "reachedShortlisted": 36,
+      "offers": 24,
+      "offerAccepted": 20,
+      "hired": 18,
+      "withdrawn": 10
+    },
+    {
+      "group": "Synthetic Group B",
+      "applications": 110,
+      "reachedScreening": 72,
+      "reachedAssessment": 44,
+      "reachedInterview": 30,
+      "reachedShortlisted": 20,
+      "offers": 12,
+      "offerAccepted": 8,
+      "hired": 7,
+      "withdrawn": 14
+    },
+    {
+      "group": "Synthetic Group C",
+      "applications": 60,
+      "reachedScreening": 45,
+      "reachedAssessment": 35,
+      "reachedInterview": 26,
+      "reachedShortlisted": 19,
+      "offers": 13,
+      "offerAccepted": 11,
+      "hired": 10,
+      "withdrawn": 5
+    },
+    {
+      "group": "Synthetic Group D (small)",
+      "applications": 4,
+      "reachedScreening": 3,
+      "reachedAssessment": 2,
+      "reachedInterview": 1,
+      "reachedShortlisted": 1,
+      "offers": 1,
+      "offerAccepted": 1,
+      "hired": 1,
+      "withdrawn": 0
+    }
+  ]
+}

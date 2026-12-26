@@ -1,0 +1,6 @@
+firstName,lastName,email,phone,province,city,currentRole,currentEmployer,yearsExperience,highestQualification,skills,stage,sourceChannel,nqfLevel,appliedAt
+Naledi,Example-Dlamini,naledi.dlamini@example.test,+27 00 555 0101,Gauteng,Johannesburg,People Analytics Specialist,Example Holdings (Fictional),5,BCom Honours Industrial Psychology,"SQL; People Analytics; Survey Design; Labour Relations",Screening,Careers portal,8,2026-10-03
+Ruan,Example-Pretorius,ruan.pretorius@example.test,+27 00 555 0102,Western Cape,Cape Town,Financial Accountant,Fictional Retail Group,6,BCom Accounting,"IFRS; Reconciliation; Excel; Payroll",Assessment,Referral,7,2026-10-07
+Amahle,Example-Ngcobo,amahle.ngcobo@example.test,+27 00 555 0103,KwaZulu-Natal,Durban,HR Business Partner,Demo Services (Pty) Ltd,7,BA Industrial Psychology,"BCEA; LRA; Coaching; Workforce Planning",Interview,LinkedIn,7,2026-10-12
+Tshepo,Example-Mokoena,tshepo.mokoena@example.test,+27 00 555 0104,Free State,Bloemfontein,Operations Supervisor,Synthetic Logistics Co,9,Diploma in Logistics Management,"Operations; Safety; Scheduling; ERP",Shortlisted,Agency,6,2026-10-15
+Kagiso,Example-Botha,kagiso.botha@example.test,+27 00 555 0105,Eastern Cape,Gqeberha,Management Consultant,Sample Advisory Partners,8,MBA,"Strategy; Stakeholder Management; Public Sector; Data Analysis",Applied,Direct application,9,2026-10-19
